@@ -1,0 +1,16 @@
+name: DragonFireballSword
+version: 1.1.0
+main: pl.ziomek.fireballplugin.Main
+api-version: '1.21'
+description: Smoczy miecz z wlasnym oddechem Endu dla Paper 1.21.11.
+author: ziomek
+commands:
+  give_smoczymiecz:
+    description: Daje rozowy Netherytowy Smoczy Miecz (Wymaga OP).
+    usage: /give_smoczymiecz
+    permission: dragonfireball.use
+    permission-message: Brak uprawnien do wladania ta magia!
+permissions:
+  dragonfireball.use:
+    description: Pozwala odebrac i uzywac Smoczego Miecza.
+    default: op
